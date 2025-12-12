@@ -1,0 +1,40 @@
+:root { color-scheme: dark; }
+.app-root { min-height: 100dvh; display:flex; flex-direction:column; }
+.app-header { display:flex; align-items:center; gap:1rem; padding:1rem 1.25rem; border-bottom:1px solid #2f2f33; background:#1c1c20; position:sticky; top:0; z-index:10; }
+.brand { font-weight:700; letter-spacing:.2px; }
+.app-main { flex:1; padding:1rem 1.25rem; }
+.app-footer { padding:.75rem 1.25rem; border-top:1px solid #2f2f33; color:#8a8a92; font-size:.9rem; }
+
+.panel { max-width: 1100px; margin: 0 auto; display:flex; flex-direction:column; gap:1rem; }
+.grid { display:grid; grid-template-columns: repeat(3, minmax(220px, 1fr)); gap: .75rem; align-items: end; }
+.grid.compact { grid-template-columns: repeat(2, minmax(220px, 1fr)); }
+.row { display:flex; gap:.5rem; align-items:center; }
+.row.wrap { flex-wrap: wrap; }
+/* Trade layout */
+.trade-layout { display:grid; grid-template-columns: 2fr 1.4fr; gap:1rem; }
+.group { background:#1f1f24; border:1px solid #2f2f33; border-radius:12px; padding:1rem; display:flex; flex-direction:column; gap:.75rem; }
+.group-title { color:#bdbdc2; font-weight:600; margin-bottom:.25rem; }
+.left-col, .right-col { display:flex; flex-direction:column; gap:1rem; }
+.daycount > span { color:#bdbdc2; margin-right:.5rem; }
+.chip { display:inline-flex; align-items:center; gap:.35rem; padding:.35rem .6rem; border-radius:999px; border:1px solid #3a3a3f; background:#2b2b2f; color:#e6e6e6; }
+.chip input { accent-color:#0e7afe; }
+.chip.active { background:#0e7afe; border-color:#0e7afe; color:#fff; }
+.chip.disabled { opacity:.6; }
+.segmented { display:flex; align-items:center; gap:.5rem; }
+.seg { padding:.45rem .8rem; border-radius:999px; border:1px solid #3a3a3f; background:#2b2b2f; color:#e6e6e6; }
+.seg.active { background:#0e7afe; border-color:#0e7afe; color:#fff; }
+.dates-grid { display:grid; grid-template-columns: 1fr auto; gap:.5rem .75rem; align-items:end; }
+.chip-btn { padding:.4rem .7rem; border-radius:8px; background:#2b2b2f; border:1px solid #3a3a3f; }
+
+label { display:flex; flex-direction:column; gap:.25rem; font-size:.95rem; }
+label > span { color:#bdbdc2; }
+input, select { background:#1f1f24; color:#e6e6e6; border:1px solid #3a3a3f; border-radius:8px; padding:.6rem .7rem; }
+button { background:#2b2b2f; color:#e6e6e6; border:1px solid #3a3a3f; border-radius:8px; padding:.55rem .9rem; }
+button:hover { background:#323238; }
+button.primary { background:#0e7afe; border-color:#0e7afe; color:white; }
+
+.table-wrap { overflow:auto; border:1px solid #2f2f33; border-radius:8px; }
+.grid-table { width:100%; border-collapse: collapse; }
+.grid-table th, .grid-table td { padding:.6rem .75rem; border-bottom:1px solid #2f2f33; text-align:left; }
+
+.card { background:#1f1f24; border:1px solid #2f2f33; border-radius:12px; padding:1rem; display:flex; flex-direction:column; gap:.5rem; }

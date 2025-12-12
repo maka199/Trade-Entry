@@ -1,0 +1,4 @@
+.nav-tabs { display:flex; gap:.5rem; }
+.tab { padding:.5rem .75rem; border-radius:6px; color:#e6e6e6; text-decoration:none; background:#2b2b2f; border:1px solid #3a3a3f; }
+.tab:hover { background:#323238; }
+.tab.active { background:#0e7afe; border-color:#0e7afe; color:white; }

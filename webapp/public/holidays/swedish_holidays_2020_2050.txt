@@ -1,0 +1,2015 @@
+2020-01-01 Nyårsdagen
+2020-01-05 Söndag
+2020-01-06 Trettondedag jul
+2020-01-12 Söndag
+2020-01-19 Söndag
+2020-01-26 Söndag
+2020-02-02 Söndag
+2020-02-09 Söndag
+2020-02-16 Söndag
+2020-02-23 Söndag
+2020-03-01 Söndag
+2020-03-08 Söndag
+2020-03-15 Söndag
+2020-03-22 Söndag
+2020-03-29 Söndag
+2020-04-05 Söndag
+2020-04-10 Långfredagen
+2020-04-12 Påskdagen; Söndag
+2020-04-13 Annandag påsk
+2020-04-19 Söndag
+2020-04-26 Söndag
+2020-05-01 Första maj
+2020-05-03 Söndag
+2020-05-10 Söndag
+2020-05-17 Söndag
+2020-05-21 Kristi himmelsfärdsdag
+2020-05-24 Söndag
+2020-05-31 Pingstdagen; Söndag
+2020-06-06 Sveriges nationaldag
+2020-06-07 Söndag
+2020-06-14 Söndag
+2020-06-19 Midsommarafton
+2020-06-20 Midsommardagen
+2020-06-21 Söndag
+2020-06-28 Söndag
+2020-07-05 Söndag
+2020-07-12 Söndag
+2020-07-19 Söndag
+2020-07-26 Söndag
+2020-08-02 Söndag
+2020-08-09 Söndag
+2020-08-16 Söndag
+2020-08-23 Söndag
+2020-08-30 Söndag
+2020-09-06 Söndag
+2020-09-13 Söndag
+2020-09-20 Söndag
+2020-09-27 Söndag
+2020-10-04 Söndag
+2020-10-11 Söndag
+2020-10-18 Söndag
+2020-10-25 Söndag
+2020-10-31 Alla helgons dag
+2020-11-01 Söndag
+2020-11-08 Söndag
+2020-11-15 Söndag
+2020-11-22 Söndag
+2020-11-29 Söndag
+2020-12-06 Söndag
+2020-12-13 Söndag
+2020-12-20 Söndag
+2020-12-24 Julafton
+2020-12-25 Juldagen
+2020-12-26 Annandag jul
+2020-12-27 Söndag
+2020-12-31 Nyårsafton
+2021-01-01 Nyårsdagen
+2021-01-03 Söndag
+2021-01-06 Trettondedag jul
+2021-01-10 Söndag
+2021-01-17 Söndag
+2021-01-24 Söndag
+2021-01-31 Söndag
+2021-02-07 Söndag
+2021-02-14 Söndag
+2021-02-21 Söndag
+2021-02-28 Söndag
+2021-03-07 Söndag
+2021-03-14 Söndag
+2021-03-21 Söndag
+2021-03-28 Söndag
+2021-04-02 Långfredagen
+2021-04-04 Påskdagen; Söndag
+2021-04-05 Annandag påsk
+2021-04-11 Söndag
+2021-04-18 Söndag
+2021-04-25 Söndag
+2021-05-01 Första maj
+2021-05-02 Söndag
+2021-05-09 Söndag
+2021-05-13 Kristi himmelsfärdsdag
+2021-05-16 Söndag
+2021-05-23 Pingstdagen; Söndag
+2021-05-30 Söndag
+2021-06-06 Sveriges nationaldag; Söndag
+2021-06-13 Söndag
+2021-06-20 Söndag
+2021-06-25 Midsommarafton
+2021-06-26 Midsommardagen
+2021-06-27 Söndag
+2021-07-04 Söndag
+2021-07-11 Söndag
+2021-07-18 Söndag
+2021-07-25 Söndag
+2021-08-01 Söndag
+2021-08-08 Söndag
+2021-08-15 Söndag
+2021-08-22 Söndag
+2021-08-29 Söndag
+2021-09-05 Söndag
+2021-09-12 Söndag
+2021-09-19 Söndag
+2021-09-26 Söndag
+2021-10-03 Söndag
+2021-10-10 Söndag
+2021-10-17 Söndag
+2021-10-24 Söndag
+2021-10-31 Söndag
+2021-11-06 Alla helgons dag
+2021-11-07 Söndag
+2021-11-14 Söndag
+2021-11-21 Söndag
+2021-11-28 Söndag
+2021-12-05 Söndag
+2021-12-12 Söndag
+2021-12-19 Söndag
+2021-12-24 Julafton
+2021-12-25 Juldagen
+2021-12-26 Annandag jul; Söndag
+2021-12-31 Nyårsafton
+2022-01-01 Nyårsdagen
+2022-01-02 Söndag
+2022-01-06 Trettondedag jul
+2022-01-09 Söndag
+2022-01-16 Söndag
+2022-01-23 Söndag
+2022-01-30 Söndag
+2022-02-06 Söndag
+2022-02-13 Söndag
+2022-02-20 Söndag
+2022-02-27 Söndag
+2022-03-06 Söndag
+2022-03-13 Söndag
+2022-03-20 Söndag
+2022-03-27 Söndag
+2022-04-03 Söndag
+2022-04-10 Söndag
+2022-04-15 Långfredagen
+2022-04-17 Påskdagen; Söndag
+2022-04-18 Annandag påsk
+2022-04-24 Söndag
+2022-05-01 Första maj; Söndag
+2022-05-08 Söndag
+2022-05-15 Söndag
+2022-05-22 Söndag
+2022-05-26 Kristi himmelsfärdsdag
+2022-05-29 Söndag
+2022-06-05 Pingstdagen; Söndag
+2022-06-06 Sveriges nationaldag
+2022-06-12 Söndag
+2022-06-19 Söndag
+2022-06-24 Midsommarafton
+2022-06-25 Midsommardagen
+2022-06-26 Söndag
+2022-07-03 Söndag
+2022-07-10 Söndag
+2022-07-17 Söndag
+2022-07-24 Söndag
+2022-07-31 Söndag
+2022-08-07 Söndag
+2022-08-14 Söndag
+2022-08-21 Söndag
+2022-08-28 Söndag
+2022-09-04 Söndag
+2022-09-11 Söndag
+2022-09-18 Söndag
+2022-09-25 Söndag
+2022-10-02 Söndag
+2022-10-09 Söndag
+2022-10-16 Söndag
+2022-10-23 Söndag
+2022-10-30 Söndag
+2022-11-05 Alla helgons dag
+2022-11-06 Söndag
+2022-11-13 Söndag
+2022-11-20 Söndag
+2022-11-27 Söndag
+2022-12-04 Söndag
+2022-12-11 Söndag
+2022-12-18 Söndag
+2022-12-24 Julafton
+2022-12-25 Juldagen; Söndag
+2022-12-26 Annandag jul
+2022-12-31 Nyårsafton
+2023-01-01 Nyårsdagen; Söndag
+2023-01-06 Trettondedag jul
+2023-01-08 Söndag
+2023-01-15 Söndag
+2023-01-22 Söndag
+2023-01-29 Söndag
+2023-02-05 Söndag
+2023-02-12 Söndag
+2023-02-19 Söndag
+2023-02-26 Söndag
+2023-03-05 Söndag
+2023-03-12 Söndag
+2023-03-19 Söndag
+2023-03-26 Söndag
+2023-04-02 Söndag
+2023-04-07 Långfredagen
+2023-04-09 Påskdagen; Söndag
+2023-04-10 Annandag påsk
+2023-04-16 Söndag
+2023-04-23 Söndag
+2023-04-30 Söndag
+2023-05-01 Första maj
+2023-05-07 Söndag
+2023-05-14 Söndag
+2023-05-18 Kristi himmelsfärdsdag
+2023-05-21 Söndag
+2023-05-28 Pingstdagen; Söndag
+2023-06-04 Söndag
+2023-06-06 Sveriges nationaldag
+2023-06-11 Söndag
+2023-06-18 Söndag
+2023-06-23 Midsommarafton
+2023-06-24 Midsommardagen
+2023-06-25 Söndag
+2023-07-02 Söndag
+2023-07-09 Söndag
+2023-07-16 Söndag
+2023-07-23 Söndag
+2023-07-30 Söndag
+2023-08-06 Söndag
+2023-08-13 Söndag
+2023-08-20 Söndag
+2023-08-27 Söndag
+2023-09-03 Söndag
+2023-09-10 Söndag
+2023-09-17 Söndag
+2023-09-24 Söndag
+2023-10-01 Söndag
+2023-10-08 Söndag
+2023-10-15 Söndag
+2023-10-22 Söndag
+2023-10-29 Söndag
+2023-11-04 Alla helgons dag
+2023-11-05 Söndag
+2023-11-12 Söndag
+2023-11-19 Söndag
+2023-11-26 Söndag
+2023-12-03 Söndag
+2023-12-10 Söndag
+2023-12-17 Söndag
+2023-12-24 Julafton; Söndag
+2023-12-25 Juldagen
+2023-12-26 Annandag jul
+2023-12-31 Nyårsafton; Söndag
+2024-01-01 Nyårsdagen
+2024-01-06 Trettondedag jul
+2024-01-07 Söndag
+2024-01-14 Söndag
+2024-01-21 Söndag
+2024-01-28 Söndag
+2024-02-04 Söndag
+2024-02-11 Söndag
+2024-02-18 Söndag
+2024-02-25 Söndag
+2024-03-03 Söndag
+2024-03-10 Söndag
+2024-03-17 Söndag
+2024-03-24 Söndag
+2024-03-29 Långfredagen
+2024-03-31 Påskdagen; Söndag
+2024-04-01 Annandag påsk
+2024-04-07 Söndag
+2024-04-14 Söndag
+2024-04-21 Söndag
+2024-04-28 Söndag
+2024-05-01 Första maj
+2024-05-05 Söndag
+2024-05-09 Kristi himmelsfärdsdag
+2024-05-12 Söndag
+2024-05-19 Pingstdagen; Söndag
+2024-05-26 Söndag
+2024-06-02 Söndag
+2024-06-06 Sveriges nationaldag
+2024-06-09 Söndag
+2024-06-16 Söndag
+2024-06-21 Midsommarafton
+2024-06-22 Midsommardagen
+2024-06-23 Söndag
+2024-06-30 Söndag
+2024-07-07 Söndag
+2024-07-14 Söndag
+2024-07-21 Söndag
+2024-07-28 Söndag
+2024-08-04 Söndag
+2024-08-11 Söndag
+2024-08-18 Söndag
+2024-08-25 Söndag
+2024-09-01 Söndag
+2024-09-08 Söndag
+2024-09-15 Söndag
+2024-09-22 Söndag
+2024-09-29 Söndag
+2024-10-06 Söndag
+2024-10-13 Söndag
+2024-10-20 Söndag
+2024-10-27 Söndag
+2024-11-02 Alla helgons dag
+2024-11-03 Söndag
+2024-11-10 Söndag
+2024-11-17 Söndag
+2024-11-24 Söndag
+2024-12-01 Söndag
+2024-12-08 Söndag
+2024-12-15 Söndag
+2024-12-22 Söndag
+2024-12-24 Julafton
+2024-12-25 Juldagen
+2024-12-26 Annandag jul
+2024-12-29 Söndag
+2024-12-31 Nyårsafton
+2025-01-01 Nyårsdagen
+2025-01-05 Söndag
+2025-01-06 Trettondedag jul
+2025-01-12 Söndag
+2025-01-19 Söndag
+2025-01-26 Söndag
+2025-02-02 Söndag
+2025-02-09 Söndag
+2025-02-16 Söndag
+2025-02-23 Söndag
+2025-03-02 Söndag
+2025-03-09 Söndag
+2025-03-16 Söndag
+2025-03-23 Söndag
+2025-03-30 Söndag
+2025-04-06 Söndag
+2025-04-13 Söndag
+2025-04-18 Långfredagen
+2025-04-20 Påskdagen; Söndag
+2025-04-21 Annandag påsk
+2025-04-27 Söndag
+2025-05-01 Första maj
+2025-05-04 Söndag
+2025-05-11 Söndag
+2025-05-18 Söndag
+2025-05-25 Söndag
+2025-05-29 Kristi himmelsfärdsdag
+2025-06-01 Söndag
+2025-06-06 Sveriges nationaldag
+2025-06-08 Pingstdagen; Söndag
+2025-06-15 Söndag
+2025-06-20 Midsommarafton
+2025-06-21 Midsommardagen
+2025-06-22 Söndag
+2025-06-29 Söndag
+2025-07-06 Söndag
+2025-07-13 Söndag
+2025-07-20 Söndag
+2025-07-27 Söndag
+2025-08-03 Söndag
+2025-08-10 Söndag
+2025-08-17 Söndag
+2025-08-24 Söndag
+2025-08-31 Söndag
+2025-09-07 Söndag
+2025-09-14 Söndag
+2025-09-21 Söndag
+2025-09-28 Söndag
+2025-10-05 Söndag
+2025-10-12 Söndag
+2025-10-19 Söndag
+2025-10-26 Söndag
+2025-11-01 Alla helgons dag
+2025-11-02 Söndag
+2025-11-09 Söndag
+2025-11-16 Söndag
+2025-11-23 Söndag
+2025-11-30 Söndag
+2025-12-07 Söndag
+2025-12-14 Söndag
+2025-12-21 Söndag
+2025-12-24 Julafton
+2025-12-25 Juldagen
+2025-12-26 Annandag jul
+2025-12-28 Söndag
+2025-12-31 Nyårsafton
+2026-01-01 Nyårsdagen
+2026-01-04 Söndag
+2026-01-06 Trettondedag jul
+2026-01-11 Söndag
+2026-01-18 Söndag
+2026-01-25 Söndag
+2026-02-01 Söndag
+2026-02-08 Söndag
+2026-02-15 Söndag
+2026-02-22 Söndag
+2026-03-01 Söndag
+2026-03-08 Söndag
+2026-03-15 Söndag
+2026-03-22 Söndag
+2026-03-29 Söndag
+2026-04-03 Långfredagen
+2026-04-05 Påskdagen; Söndag
+2026-04-06 Annandag påsk
+2026-04-12 Söndag
+2026-04-19 Söndag
+2026-04-26 Söndag
+2026-05-01 Första maj
+2026-05-03 Söndag
+2026-05-10 Söndag
+2026-05-14 Kristi himmelsfärdsdag
+2026-05-17 Söndag
+2026-05-24 Pingstdagen; Söndag
+2026-05-31 Söndag
+2026-06-06 Sveriges nationaldag
+2026-06-07 Söndag
+2026-06-14 Söndag
+2026-06-19 Midsommarafton
+2026-06-20 Midsommardagen
+2026-06-21 Söndag
+2026-06-28 Söndag
+2026-07-05 Söndag
+2026-07-12 Söndag
+2026-07-19 Söndag
+2026-07-26 Söndag
+2026-08-02 Söndag
+2026-08-09 Söndag
+2026-08-16 Söndag
+2026-08-23 Söndag
+2026-08-30 Söndag
+2026-09-06 Söndag
+2026-09-13 Söndag
+2026-09-20 Söndag
+2026-09-27 Söndag
+2026-10-04 Söndag
+2026-10-11 Söndag
+2026-10-18 Söndag
+2026-10-25 Söndag
+2026-10-31 Alla helgons dag
+2026-11-01 Söndag
+2026-11-08 Söndag
+2026-11-15 Söndag
+2026-11-22 Söndag
+2026-11-29 Söndag
+2026-12-06 Söndag
+2026-12-13 Söndag
+2026-12-20 Söndag
+2026-12-24 Julafton
+2026-12-25 Juldagen
+2026-12-26 Annandag jul
+2026-12-27 Söndag
+2026-12-31 Nyårsafton
+2027-01-01 Nyårsdagen
+2027-01-03 Söndag
+2027-01-06 Trettondedag jul
+2027-01-10 Söndag
+2027-01-17 Söndag
+2027-01-24 Söndag
+2027-01-31 Söndag
+2027-02-07 Söndag
+2027-02-14 Söndag
+2027-02-21 Söndag
+2027-02-28 Söndag
+2027-03-07 Söndag
+2027-03-14 Söndag
+2027-03-21 Söndag
+2027-03-26 Långfredagen
+2027-03-28 Påskdagen; Söndag
+2027-03-29 Annandag påsk
+2027-04-04 Söndag
+2027-04-11 Söndag
+2027-04-18 Söndag
+2027-04-25 Söndag
+2027-05-01 Första maj
+2027-05-02 Söndag
+2027-05-06 Kristi himmelsfärdsdag
+2027-05-09 Söndag
+2027-05-16 Pingstdagen; Söndag
+2027-05-23 Söndag
+2027-05-30 Söndag
+2027-06-06 Sveriges nationaldag; Söndag
+2027-06-13 Söndag
+2027-06-20 Söndag
+2027-06-25 Midsommarafton
+2027-06-26 Midsommardagen
+2027-06-27 Söndag
+2027-07-04 Söndag
+2027-07-11 Söndag
+2027-07-18 Söndag
+2027-07-25 Söndag
+2027-08-01 Söndag
+2027-08-08 Söndag
+2027-08-15 Söndag
+2027-08-22 Söndag
+2027-08-29 Söndag
+2027-09-05 Söndag
+2027-09-12 Söndag
+2027-09-19 Söndag
+2027-09-26 Söndag
+2027-10-03 Söndag
+2027-10-10 Söndag
+2027-10-17 Söndag
+2027-10-24 Söndag
+2027-10-31 Söndag
+2027-11-06 Alla helgons dag
+2027-11-07 Söndag
+2027-11-14 Söndag
+2027-11-21 Söndag
+2027-11-28 Söndag
+2027-12-05 Söndag
+2027-12-12 Söndag
+2027-12-19 Söndag
+2027-12-24 Julafton
+2027-12-25 Juldagen
+2027-12-26 Annandag jul; Söndag
+2027-12-31 Nyårsafton
+2028-01-01 Nyårsdagen
+2028-01-02 Söndag
+2028-01-06 Trettondedag jul
+2028-01-09 Söndag
+2028-01-16 Söndag
+2028-01-23 Söndag
+2028-01-30 Söndag
+2028-02-06 Söndag
+2028-02-13 Söndag
+2028-02-20 Söndag
+2028-02-27 Söndag
+2028-03-05 Söndag
+2028-03-12 Söndag
+2028-03-19 Söndag
+2028-03-26 Söndag
+2028-04-02 Söndag
+2028-04-09 Söndag
+2028-04-14 Långfredagen
+2028-04-16 Påskdagen; Söndag
+2028-04-17 Annandag påsk
+2028-04-23 Söndag
+2028-04-30 Söndag
+2028-05-01 Första maj
+2028-05-07 Söndag
+2028-05-14 Söndag
+2028-05-21 Söndag
+2028-05-25 Kristi himmelsfärdsdag
+2028-05-28 Söndag
+2028-06-04 Pingstdagen; Söndag
+2028-06-06 Sveriges nationaldag
+2028-06-11 Söndag
+2028-06-18 Söndag
+2028-06-23 Midsommarafton
+2028-06-24 Midsommardagen
+2028-06-25 Söndag
+2028-07-02 Söndag
+2028-07-09 Söndag
+2028-07-16 Söndag
+2028-07-23 Söndag
+2028-07-30 Söndag
+2028-08-06 Söndag
+2028-08-13 Söndag
+2028-08-20 Söndag
+2028-08-27 Söndag
+2028-09-03 Söndag
+2028-09-10 Söndag
+2028-09-17 Söndag
+2028-09-24 Söndag
+2028-10-01 Söndag
+2028-10-08 Söndag
+2028-10-15 Söndag
+2028-10-22 Söndag
+2028-10-29 Söndag
+2028-11-04 Alla helgons dag
+2028-11-05 Söndag
+2028-11-12 Söndag
+2028-11-19 Söndag
+2028-11-26 Söndag
+2028-12-03 Söndag
+2028-12-10 Söndag
+2028-12-17 Söndag
+2028-12-24 Julafton; Söndag
+2028-12-25 Juldagen
+2028-12-26 Annandag jul
+2028-12-31 Nyårsafton; Söndag
+2029-01-01 Nyårsdagen
+2029-01-06 Trettondedag jul
+2029-01-07 Söndag
+2029-01-14 Söndag
+2029-01-21 Söndag
+2029-01-28 Söndag
+2029-02-04 Söndag
+2029-02-11 Söndag
+2029-02-18 Söndag
+2029-02-25 Söndag
+2029-03-04 Söndag
+2029-03-11 Söndag
+2029-03-18 Söndag
+2029-03-25 Söndag
+2029-03-30 Långfredagen
+2029-04-01 Påskdagen; Söndag
+2029-04-02 Annandag påsk
+2029-04-08 Söndag
+2029-04-15 Söndag
+2029-04-22 Söndag
+2029-04-29 Söndag
+2029-05-01 Första maj
+2029-05-06 Söndag
+2029-05-10 Kristi himmelsfärdsdag
+2029-05-13 Söndag
+2029-05-20 Pingstdagen; Söndag
+2029-05-27 Söndag
+2029-06-03 Söndag
+2029-06-06 Sveriges nationaldag
+2029-06-10 Söndag
+2029-06-17 Söndag
+2029-06-22 Midsommarafton
+2029-06-23 Midsommardagen
+2029-06-24 Söndag
+2029-07-01 Söndag
+2029-07-08 Söndag
+2029-07-15 Söndag
+2029-07-22 Söndag
+2029-07-29 Söndag
+2029-08-05 Söndag
+2029-08-12 Söndag
+2029-08-19 Söndag
+2029-08-26 Söndag
+2029-09-02 Söndag
+2029-09-09 Söndag
+2029-09-16 Söndag
+2029-09-23 Söndag
+2029-09-30 Söndag
+2029-10-07 Söndag
+2029-10-14 Söndag
+2029-10-21 Söndag
+2029-10-28 Söndag
+2029-11-03 Alla helgons dag
+2029-11-04 Söndag
+2029-11-11 Söndag
+2029-11-18 Söndag
+2029-11-25 Söndag
+2029-12-02 Söndag
+2029-12-09 Söndag
+2029-12-16 Söndag
+2029-12-23 Söndag
+2029-12-24 Julafton
+2029-12-25 Juldagen
+2029-12-26 Annandag jul
+2029-12-30 Söndag
+2029-12-31 Nyårsafton
+2030-01-01 Nyårsdagen
+2030-01-06 Söndag; Trettondedag jul
+2030-01-13 Söndag
+2030-01-20 Söndag
+2030-01-27 Söndag
+2030-02-03 Söndag
+2030-02-10 Söndag
+2030-02-17 Söndag
+2030-02-24 Söndag
+2030-03-03 Söndag
+2030-03-10 Söndag
+2030-03-17 Söndag
+2030-03-24 Söndag
+2030-03-31 Söndag
+2030-04-07 Söndag
+2030-04-14 Söndag
+2030-04-19 Långfredagen
+2030-04-21 Påskdagen; Söndag
+2030-04-22 Annandag påsk
+2030-04-28 Söndag
+2030-05-01 Första maj
+2030-05-05 Söndag
+2030-05-12 Söndag
+2030-05-19 Söndag
+2030-05-26 Söndag
+2030-05-30 Kristi himmelsfärdsdag
+2030-06-02 Söndag
+2030-06-06 Sveriges nationaldag
+2030-06-09 Pingstdagen; Söndag
+2030-06-16 Söndag
+2030-06-21 Midsommarafton
+2030-06-22 Midsommardagen
+2030-06-23 Söndag
+2030-06-30 Söndag
+2030-07-07 Söndag
+2030-07-14 Söndag
+2030-07-21 Söndag
+2030-07-28 Söndag
+2030-08-04 Söndag
+2030-08-11 Söndag
+2030-08-18 Söndag
+2030-08-25 Söndag
+2030-09-01 Söndag
+2030-09-08 Söndag
+2030-09-15 Söndag
+2030-09-22 Söndag
+2030-09-29 Söndag
+2030-10-06 Söndag
+2030-10-13 Söndag
+2030-10-20 Söndag
+2030-10-27 Söndag
+2030-11-02 Alla helgons dag
+2030-11-03 Söndag
+2030-11-10 Söndag
+2030-11-17 Söndag
+2030-11-24 Söndag
+2030-12-01 Söndag
+2030-12-08 Söndag
+2030-12-15 Söndag
+2030-12-22 Söndag
+2030-12-24 Julafton
+2030-12-25 Juldagen
+2030-12-26 Annandag jul
+2030-12-29 Söndag
+2030-12-31 Nyårsafton
+2031-01-01 Nyårsdagen
+2031-01-05 Söndag
+2031-01-06 Trettondedag jul
+2031-01-12 Söndag
+2031-01-19 Söndag
+2031-01-26 Söndag
+2031-02-02 Söndag
+2031-02-09 Söndag
+2031-02-16 Söndag
+2031-02-23 Söndag
+2031-03-02 Söndag
+2031-03-09 Söndag
+2031-03-16 Söndag
+2031-03-23 Söndag
+2031-03-30 Söndag
+2031-04-06 Söndag
+2031-04-11 Långfredagen
+2031-04-13 Påskdagen; Söndag
+2031-04-14 Annandag påsk
+2031-04-20 Söndag
+2031-04-27 Söndag
+2031-05-01 Första maj
+2031-05-04 Söndag
+2031-05-11 Söndag
+2031-05-18 Söndag
+2031-05-22 Kristi himmelsfärdsdag
+2031-05-25 Söndag
+2031-06-01 Pingstdagen; Söndag
+2031-06-06 Sveriges nationaldag
+2031-06-08 Söndag
+2031-06-15 Söndag
+2031-06-20 Midsommarafton
+2031-06-21 Midsommardagen
+2031-06-22 Söndag
+2031-06-29 Söndag
+2031-07-06 Söndag
+2031-07-13 Söndag
+2031-07-20 Söndag
+2031-07-27 Söndag
+2031-08-03 Söndag
+2031-08-10 Söndag
+2031-08-17 Söndag
+2031-08-24 Söndag
+2031-08-31 Söndag
+2031-09-07 Söndag
+2031-09-14 Söndag
+2031-09-21 Söndag
+2031-09-28 Söndag
+2031-10-05 Söndag
+2031-10-12 Söndag
+2031-10-19 Söndag
+2031-10-26 Söndag
+2031-11-01 Alla helgons dag
+2031-11-02 Söndag
+2031-11-09 Söndag
+2031-11-16 Söndag
+2031-11-23 Söndag
+2031-11-30 Söndag
+2031-12-07 Söndag
+2031-12-14 Söndag
+2031-12-21 Söndag
+2031-12-24 Julafton
+2031-12-25 Juldagen
+2031-12-26 Annandag jul
+2031-12-28 Söndag
+2031-12-31 Nyårsafton
+2032-01-01 Nyårsdagen
+2032-01-04 Söndag
+2032-01-06 Trettondedag jul
+2032-01-11 Söndag
+2032-01-18 Söndag
+2032-01-25 Söndag
+2032-02-01 Söndag
+2032-02-08 Söndag
+2032-02-15 Söndag
+2032-02-22 Söndag
+2032-02-29 Söndag
+2032-03-07 Söndag
+2032-03-14 Söndag
+2032-03-21 Söndag
+2032-03-26 Långfredagen
+2032-03-28 Påskdagen; Söndag
+2032-03-29 Annandag påsk
+2032-04-04 Söndag
+2032-04-11 Söndag
+2032-04-18 Söndag
+2032-04-25 Söndag
+2032-05-01 Första maj
+2032-05-02 Söndag
+2032-05-06 Kristi himmelsfärdsdag
+2032-05-09 Söndag
+2032-05-16 Pingstdagen; Söndag
+2032-05-23 Söndag
+2032-05-30 Söndag
+2032-06-06 Sveriges nationaldag; Söndag
+2032-06-13 Söndag
+2032-06-20 Söndag
+2032-06-25 Midsommarafton
+2032-06-26 Midsommardagen
+2032-06-27 Söndag
+2032-07-04 Söndag
+2032-07-11 Söndag
+2032-07-18 Söndag
+2032-07-25 Söndag
+2032-08-01 Söndag
+2032-08-08 Söndag
+2032-08-15 Söndag
+2032-08-22 Söndag
+2032-08-29 Söndag
+2032-09-05 Söndag
+2032-09-12 Söndag
+2032-09-19 Söndag
+2032-09-26 Söndag
+2032-10-03 Söndag
+2032-10-10 Söndag
+2032-10-17 Söndag
+2032-10-24 Söndag
+2032-10-31 Söndag
+2032-11-06 Alla helgons dag
+2032-11-07 Söndag
+2032-11-14 Söndag
+2032-11-21 Söndag
+2032-11-28 Söndag
+2032-12-05 Söndag
+2032-12-12 Söndag
+2032-12-19 Söndag
+2032-12-24 Julafton
+2032-12-25 Juldagen
+2032-12-26 Annandag jul; Söndag
+2032-12-31 Nyårsafton
+2033-01-01 Nyårsdagen
+2033-01-02 Söndag
+2033-01-06 Trettondedag jul
+2033-01-09 Söndag
+2033-01-16 Söndag
+2033-01-23 Söndag
+2033-01-30 Söndag
+2033-02-06 Söndag
+2033-02-13 Söndag
+2033-02-20 Söndag
+2033-02-27 Söndag
+2033-03-06 Söndag
+2033-03-13 Söndag
+2033-03-20 Söndag
+2033-03-27 Söndag
+2033-04-03 Söndag
+2033-04-10 Söndag
+2033-04-15 Långfredagen
+2033-04-17 Påskdagen; Söndag
+2033-04-18 Annandag påsk
+2033-04-24 Söndag
+2033-05-01 Första maj; Söndag
+2033-05-08 Söndag
+2033-05-15 Söndag
+2033-05-22 Söndag
+2033-05-26 Kristi himmelsfärdsdag
+2033-05-29 Söndag
+2033-06-05 Pingstdagen; Söndag
+2033-06-06 Sveriges nationaldag
+2033-06-12 Söndag
+2033-06-19 Söndag
+2033-06-24 Midsommarafton
+2033-06-25 Midsommardagen
+2033-06-26 Söndag
+2033-07-03 Söndag
+2033-07-10 Söndag
+2033-07-17 Söndag
+2033-07-24 Söndag
+2033-07-31 Söndag
+2033-08-07 Söndag
+2033-08-14 Söndag
+2033-08-21 Söndag
+2033-08-28 Söndag
+2033-09-04 Söndag
+2033-09-11 Söndag
+2033-09-18 Söndag
+2033-09-25 Söndag
+2033-10-02 Söndag
+2033-10-09 Söndag
+2033-10-16 Söndag
+2033-10-23 Söndag
+2033-10-30 Söndag
+2033-11-05 Alla helgons dag
+2033-11-06 Söndag
+2033-11-13 Söndag
+2033-11-20 Söndag
+2033-11-27 Söndag
+2033-12-04 Söndag
+2033-12-11 Söndag
+2033-12-18 Söndag
+2033-12-24 Julafton
+2033-12-25 Juldagen; Söndag
+2033-12-26 Annandag jul
+2033-12-31 Nyårsafton
+2034-01-01 Nyårsdagen; Söndag
+2034-01-06 Trettondedag jul
+2034-01-08 Söndag
+2034-01-15 Söndag
+2034-01-22 Söndag
+2034-01-29 Söndag
+2034-02-05 Söndag
+2034-02-12 Söndag
+2034-02-19 Söndag
+2034-02-26 Söndag
+2034-03-05 Söndag
+2034-03-12 Söndag
+2034-03-19 Söndag
+2034-03-26 Söndag
+2034-04-02 Söndag
+2034-04-07 Långfredagen
+2034-04-09 Påskdagen; Söndag
+2034-04-10 Annandag påsk
+2034-04-16 Söndag
+2034-04-23 Söndag
+2034-04-30 Söndag
+2034-05-01 Första maj
+2034-05-07 Söndag
+2034-05-14 Söndag
+2034-05-18 Kristi himmelsfärdsdag
+2034-05-21 Söndag
+2034-05-28 Pingstdagen; Söndag
+2034-06-04 Söndag
+2034-06-06 Sveriges nationaldag
+2034-06-11 Söndag
+2034-06-18 Söndag
+2034-06-23 Midsommarafton
+2034-06-24 Midsommardagen
+2034-06-25 Söndag
+2034-07-02 Söndag
+2034-07-09 Söndag
+2034-07-16 Söndag
+2034-07-23 Söndag
+2034-07-30 Söndag
+2034-08-06 Söndag
+2034-08-13 Söndag
+2034-08-20 Söndag
+2034-08-27 Söndag
+2034-09-03 Söndag
+2034-09-10 Söndag
+2034-09-17 Söndag
+2034-09-24 Söndag
+2034-10-01 Söndag
+2034-10-08 Söndag
+2034-10-15 Söndag
+2034-10-22 Söndag
+2034-10-29 Söndag
+2034-11-04 Alla helgons dag
+2034-11-05 Söndag
+2034-11-12 Söndag
+2034-11-19 Söndag
+2034-11-26 Söndag
+2034-12-03 Söndag
+2034-12-10 Söndag
+2034-12-17 Söndag
+2034-12-24 Julafton; Söndag
+2034-12-25 Juldagen
+2034-12-26 Annandag jul
+2034-12-31 Nyårsafton; Söndag
+2035-01-01 Nyårsdagen
+2035-01-06 Trettondedag jul
+2035-01-07 Söndag
+2035-01-14 Söndag
+2035-01-21 Söndag
+2035-01-28 Söndag
+2035-02-04 Söndag
+2035-02-11 Söndag
+2035-02-18 Söndag
+2035-02-25 Söndag
+2035-03-04 Söndag
+2035-03-11 Söndag
+2035-03-18 Söndag
+2035-03-23 Långfredagen
+2035-03-25 Påskdagen; Söndag
+2035-03-26 Annandag påsk
+2035-04-01 Söndag
+2035-04-08 Söndag
+2035-04-15 Söndag
+2035-04-22 Söndag
+2035-04-29 Söndag
+2035-05-01 Första maj
+2035-05-03 Kristi himmelsfärdsdag
+2035-05-06 Söndag
+2035-05-13 Pingstdagen; Söndag
+2035-05-20 Söndag
+2035-05-27 Söndag
+2035-06-03 Söndag
+2035-06-06 Sveriges nationaldag
+2035-06-10 Söndag
+2035-06-17 Söndag
+2035-06-22 Midsommarafton
+2035-06-23 Midsommardagen
+2035-06-24 Söndag
+2035-07-01 Söndag
+2035-07-08 Söndag
+2035-07-15 Söndag
+2035-07-22 Söndag
+2035-07-29 Söndag
+2035-08-05 Söndag
+2035-08-12 Söndag
+2035-08-19 Söndag
+2035-08-26 Söndag
+2035-09-02 Söndag
+2035-09-09 Söndag
+2035-09-16 Söndag
+2035-09-23 Söndag
+2035-09-30 Söndag
+2035-10-07 Söndag
+2035-10-14 Söndag
+2035-10-21 Söndag
+2035-10-28 Söndag
+2035-11-03 Alla helgons dag
+2035-11-04 Söndag
+2035-11-11 Söndag
+2035-11-18 Söndag
+2035-11-25 Söndag
+2035-12-02 Söndag
+2035-12-09 Söndag
+2035-12-16 Söndag
+2035-12-23 Söndag
+2035-12-24 Julafton
+2035-12-25 Juldagen
+2035-12-26 Annandag jul
+2035-12-30 Söndag
+2035-12-31 Nyårsafton
+2036-01-01 Nyårsdagen
+2036-01-06 Söndag; Trettondedag jul
+2036-01-13 Söndag
+2036-01-20 Söndag
+2036-01-27 Söndag
+2036-02-03 Söndag
+2036-02-10 Söndag
+2036-02-17 Söndag
+2036-02-24 Söndag
+2036-03-02 Söndag
+2036-03-09 Söndag
+2036-03-16 Söndag
+2036-03-23 Söndag
+2036-03-30 Söndag
+2036-04-06 Söndag
+2036-04-11 Långfredagen
+2036-04-13 Påskdagen; Söndag
+2036-04-14 Annandag påsk
+2036-04-20 Söndag
+2036-04-27 Söndag
+2036-05-01 Första maj
+2036-05-03 Söndag
+2036-05-10 Söndag
+2036-05-14 Kristi himmelsfärdsdag
+2036-05-17 Söndag
+2036-05-24 Pingstdagen; Söndag
+2036-05-31 Söndag
+2036-06-06 Sveriges nationaldag
+2036-06-07 Söndag
+2036-06-14 Söndag
+2036-06-19 Midsommarafton
+2036-06-20 Midsommardagen
+2036-06-21 Söndag
+2036-06-28 Söndag
+2036-07-05 Söndag
+2036-07-12 Söndag
+2036-07-19 Söndag
+2036-07-26 Söndag
+2036-08-02 Söndag
+2036-08-09 Söndag
+2036-08-16 Söndag
+2036-08-23 Söndag
+2036-08-30 Söndag
+2036-09-07 Söndag
+2036-09-14 Söndag
+2036-09-21 Söndag
+2036-09-28 Söndag
+2036-10-05 Söndag
+2036-10-12 Söndag
+2036-10-19 Söndag
+2036-10-26 Söndag
+2036-11-01 Alla helgons dag
+2036-11-02 Söndag
+2036-11-09 Söndag
+2036-11-16 Söndag
+2036-11-23 Söndag
+2036-11-30 Söndag
+2036-12-07 Söndag
+2036-12-14 Söndag
+2036-12-21 Söndag
+2036-12-24 Julafton
+2036-12-25 Juldagen
+2036-12-26 Annandag jul
+2036-12-28 Söndag
+2036-12-31 Nyårsafton
+2037-01-01 Nyårsdagen
+2037-01-04 Söndag
+2037-01-06 Trettondedag jul
+2037-01-11 Söndag
+2037-01-18 Söndag
+2037-01-25 Söndag
+2037-02-01 Söndag
+2037-02-08 Söndag
+2037-02-15 Söndag
+2037-02-22 Söndag
+2037-03-01 Söndag
+2037-03-08 Söndag
+2037-03-15 Söndag
+2037-03-22 Söndag
+2037-03-29 Söndag
+2037-04-03 Långfredagen
+2037-04-05 Påskdagen; Söndag
+2037-04-06 Annandag påsk
+2037-04-12 Söndag
+2037-04-19 Söndag
+2037-04-26 Söndag
+2037-05-01 Första maj
+2037-05-03 Söndag
+2037-05-10 Söndag
+2037-05-14 Kristi himmelsfärdsdag
+2037-05-17 Söndag
+2037-05-24 Pingstdagen; Söndag
+2037-05-31 Söndag
+2037-06-06 Sveriges nationaldag
+2037-06-07 Söndag
+2037-06-14 Söndag
+2037-06-19 Midsommarafton
+2037-06-20 Midsommardagen
+2037-06-21 Söndag
+2037-06-28 Söndag
+2037-07-05 Söndag
+2037-07-12 Söndag
+2037-07-19 Söndag
+2037-07-26 Söndag
+2037-08-02 Söndag
+2037-08-09 Söndag
+2037-08-16 Söndag
+2037-08-23 Söndag
+2037-08-30 Söndag
+2037-09-06 Söndag
+2037-09-13 Söndag
+2037-09-20 Söndag
+2037-09-27 Söndag
+2037-10-04 Söndag
+2037-10-11 Söndag
+2037-10-18 Söndag
+2037-10-25 Söndag
+2037-10-31 Alla helgons dag
+2037-11-01 Söndag
+2037-11-08 Söndag
+2037-11-15 Söndag
+2037-11-22 Söndag
+2037-11-29 Söndag
+2037-12-06 Söndag
+2037-12-13 Söndag
+2037-12-20 Söndag
+2037-12-24 Julafton
+2037-12-25 Juldagen
+2037-12-26 Annandag jul
+2037-12-27 Söndag
+2037-12-31 Nyårsafton
+2038-01-01 Nyårsdagen
+2038-01-03 Söndag
+2038-01-06 Trettondedag jul
+2038-01-10 Söndag
+2038-01-17 Söndag
+2038-01-24 Söndag
+2038-01-31 Söndag
+2038-02-07 Söndag
+2038-02-14 Söndag
+2038-02-21 Söndag
+2038-02-28 Söndag
+2038-03-07 Söndag
+2038-03-14 Söndag
+2038-03-21 Söndag
+2038-03-28 Söndag
+2038-04-04 Söndag
+2038-04-11 Söndag
+2038-04-18 Söndag
+2038-04-23 Långfredagen
+2038-04-25 Påskdagen; Söndag
+2038-04-26 Annandag påsk
+2038-05-01 Första maj
+2038-05-02 Söndag
+2038-05-09 Söndag
+2038-05-16 Söndag
+2038-05-23 Söndag
+2038-05-30 Söndag
+2038-06-03 Kristi himmelsfärdsdag
+2038-06-06 Sveriges nationaldag; Söndag
+2038-06-13 Pingstdagen; Söndag
+2038-06-20 Söndag
+2038-06-25 Midsommarafton
+2038-06-26 Midsommardagen
+2038-06-27 Söndag
+2038-07-04 Söndag
+2038-07-11 Söndag
+2038-07-18 Söndag
+2038-07-25 Söndag
+2038-08-01 Söndag
+2038-08-08 Söndag
+2038-08-15 Söndag
+2038-08-22 Söndag
+2038-08-29 Söndag
+2038-09-05 Söndag
+2038-09-12 Söndag
+2038-09-19 Söndag
+2038-09-26 Söndag
+2038-10-03 Söndag
+2038-10-10 Söndag
+2038-10-17 Söndag
+2038-10-24 Söndag
+2038-10-31 Söndag
+2038-11-06 Alla helgons dag
+2038-11-07 Söndag
+2038-11-14 Söndag
+2038-11-21 Söndag
+2038-11-28 Söndag
+2038-12-05 Söndag
+2038-12-12 Söndag
+2038-12-19 Söndag
+2038-12-24 Julafton
+2038-12-25 Juldagen
+2038-12-26 Annandag jul; Söndag
+2038-12-31 Nyårsafton
+2039-01-01 Nyårsdagen
+2039-01-02 Söndag
+2039-01-06 Trettondedag jul
+2039-01-09 Söndag
+2039-01-16 Söndag
+2039-01-23 Söndag
+2039-01-30 Söndag
+2039-02-06 Söndag
+2039-02-13 Söndag
+2039-02-20 Söndag
+2039-02-27 Söndag
+2039-03-06 Söndag
+2039-03-13 Söndag
+2039-03-20 Söndag
+2039-03-27 Söndag
+2039-04-03 Söndag
+2039-04-08 Långfredagen
+2039-04-10 Påskdagen; Söndag
+2039-04-11 Annandag påsk
+2039-04-17 Söndag
+2039-04-24 Söndag
+2039-05-01 Första maj; Söndag
+2039-05-08 Söndag
+2039-05-15 Söndag
+2039-05-19 Kristi himmelsfärdsdag
+2039-05-22 Söndag
+2039-05-29 Pingstdagen; Söndag
+2039-06-05 Söndag
+2039-06-06 Sveriges nationaldag
+2039-06-12 Söndag
+2039-06-19 Söndag
+2039-06-24 Midsommarafton
+2039-06-25 Midsommardagen
+2039-06-26 Söndag
+2039-07-03 Söndag
+2039-07-10 Söndag
+2039-07-17 Söndag
+2039-07-24 Söndag
+2039-07-31 Söndag
+2039-08-07 Söndag
+2039-08-14 Söndag
+2039-08-21 Söndag
+2039-08-28 Söndag
+2039-09-04 Söndag
+2039-09-11 Söndag
+2039-09-18 Söndag
+2039-09-25 Söndag
+2039-10-02 Söndag
+2039-10-09 Söndag
+2039-10-16 Söndag
+2039-10-23 Söndag
+2039-10-30 Söndag
+2039-11-05 Alla helgons dag
+2039-11-06 Söndag
+2039-11-13 Söndag
+2039-11-20 Söndag
+2039-11-27 Söndag
+2039-12-04 Söndag
+2039-12-11 Söndag
+2039-12-18 Söndag
+2039-12-24 Julafton
+2039-12-25 Juldagen; Söndag
+2039-12-26 Annandag jul
+2039-12-31 Nyårsafton
+2040-01-01 Nyårsdagen; Söndag
+2040-01-06 Trettondedag jul
+2040-01-08 Söndag
+2040-01-15 Söndag
+2040-01-22 Söndag
+2040-01-29 Söndag
+2040-02-05 Söndag
+2040-02-12 Söndag
+2040-02-19 Söndag
+2040-02-26 Söndag
+2040-03-04 Söndag
+2040-03-11 Söndag
+2040-03-18 Söndag
+2040-03-25 Söndag
+2040-03-30 Långfredagen
+2040-04-01 Påskdagen; Söndag
+2040-04-02 Annandag påsk
+2040-04-08 Söndag
+2040-04-15 Söndag
+2040-04-22 Söndag
+2040-04-29 Söndag
+2040-05-01 Första maj
+2040-05-06 Söndag
+2040-05-10 Kristi himmelsfärdsdag
+2040-05-13 Söndag
+2040-05-20 Pingstdagen; Söndag
+2040-05-27 Söndag
+2040-06-03 Söndag
+2040-06-06 Sveriges nationaldag
+2040-06-10 Söndag
+2040-06-17 Söndag
+2040-06-22 Midsommarafton
+2040-06-23 Midsommardagen
+2040-06-24 Söndag
+2040-07-01 Söndag
+2040-07-08 Söndag
+2040-07-15 Söndag
+2040-07-22 Söndag
+2040-07-29 Söndag
+2040-08-05 Söndag
+2040-08-12 Söndag
+2040-08-19 Söndag
+2040-08-26 Söndag
+2040-09-02 Söndag
+2040-09-09 Söndag
+2040-09-16 Söndag
+2040-09-23 Söndag
+2040-09-30 Söndag
+2040-10-07 Söndag
+2040-10-14 Söndag
+2040-10-21 Söndag
+2040-10-28 Söndag
+2040-11-03 Alla helgons dag
+2040-11-04 Söndag
+2040-11-11 Söndag
+2040-11-18 Söndag
+2040-11-25 Söndag
+2040-12-02 Söndag
+2040-12-09 Söndag
+2040-12-16 Söndag
+2040-12-23 Söndag
+2040-12-24 Julafton
+2040-12-25 Juldagen
+2040-12-26 Annandag jul
+2040-12-30 Söndag
+2040-12-31 Nyårsafton
+2041-01-01 Nyårsdagen
+2041-01-06 Söndag; Trettondedag jul
+2041-01-13 Söndag
+2041-01-20 Söndag
+2041-01-27 Söndag
+2041-02-03 Söndag
+2041-02-10 Söndag
+2041-02-17 Söndag
+2041-02-24 Söndag
+2041-03-03 Söndag
+2041-03-10 Söndag
+2041-03-17 Söndag
+2041-03-24 Söndag
+2041-03-31 Söndag
+2041-04-07 Söndag
+2041-04-14 Söndag
+2041-04-19 Långfredagen
+2041-04-21 Påskdagen; Söndag
+2041-04-22 Annandag påsk
+2041-04-28 Söndag
+2041-05-01 Första maj
+2041-05-05 Söndag
+2041-05-12 Söndag
+2041-05-19 Söndag
+2041-05-26 Söndag
+2041-05-30 Kristi himmelsfärdsdag
+2041-06-02 Söndag
+2041-06-06 Sveriges nationaldag
+2041-06-09 Pingstdagen; Söndag
+2041-06-16 Söndag
+2041-06-21 Midsommarafton
+2041-06-22 Midsommardagen
+2041-06-23 Söndag
+2041-06-30 Söndag
+2041-07-07 Söndag
+2041-07-14 Söndag
+2041-07-21 Söndag
+2041-07-28 Söndag
+2041-08-04 Söndag
+2041-08-11 Söndag
+2041-08-18 Söndag
+2041-08-25 Söndag
+2041-09-01 Söndag
+2041-09-08 Söndag
+2041-09-15 Söndag
+2041-09-22 Söndag
+2041-09-29 Söndag
+2041-10-06 Söndag
+2041-10-13 Söndag
+2041-10-20 Söndag
+2041-10-27 Söndag
+2041-11-02 Alla helgons dag
+2041-11-03 Söndag
+2041-11-10 Söndag
+2041-11-17 Söndag
+2041-11-24 Söndag
+2041-12-01 Söndag
+2041-12-08 Söndag
+2041-12-15 Söndag
+2041-12-22 Söndag
+2041-12-24 Julafton
+2041-12-25 Juldagen
+2041-12-26 Annandag jul
+2041-12-29 Söndag
+2041-12-31 Nyårsafton
+2042-01-01 Nyårsdagen
+2042-01-05 Söndag
+2042-01-06 Trettondedag jul
+2042-01-12 Söndag
+2042-01-19 Söndag
+2042-01-26 Söndag
+2042-02-02 Söndag
+2042-02-09 Söndag
+2042-02-16 Söndag
+2042-02-23 Söndag
+2042-03-02 Söndag
+2042-03-09 Söndag
+2042-03-16 Söndag
+2042-03-23 Söndag
+2042-03-30 Söndag
+2042-04-04 Långfredagen
+2042-04-06 Påskdagen; Söndag
+2042-04-07 Annandag påsk
+2042-04-13 Söndag
+2042-04-20 Söndag
+2042-04-27 Söndag
+2042-05-01 Första maj
+2042-05-04 Söndag
+2042-05-11 Söndag
+2042-05-15 Kristi himmelsfärdsdag
+2042-05-18 Söndag
+2042-05-25 Pingstdagen; Söndag
+2042-06-01 Söndag
+2042-06-06 Sveriges nationaldag
+2042-06-08 Söndag
+2042-06-15 Söndag
+2042-06-20 Midsommarafton
+2042-06-21 Midsommardagen
+2042-06-22 Söndag
+2042-06-29 Söndag
+2042-07-06 Söndag
+2042-07-13 Söndag
+2042-07-20 Söndag
+2042-07-27 Söndag
+2042-08-03 Söndag
+2042-08-10 Söndag
+2042-08-17 Söndag
+2042-08-24 Söndag
+2042-08-31 Söndag
+2042-09-07 Söndag
+2042-09-14 Söndag
+2042-09-21 Söndag
+2042-09-28 Söndag
+2042-10-05 Söndag
+2042-10-12 Söndag
+2042-10-19 Söndag
+2042-10-26 Söndag
+2042-11-01 Alla helgons dag
+2042-11-02 Söndag
+2042-11-09 Söndag
+2042-11-16 Söndag
+2042-11-23 Söndag
+2042-11-30 Söndag
+2042-12-07 Söndag
+2042-12-14 Söndag
+2042-12-21 Söndag
+2042-12-24 Julafton
+2042-12-25 Juldagen
+2042-12-26 Annandag jul
+2042-12-28 Söndag
+2042-12-31 Nyårsafton
+2043-01-01 Nyårsdagen
+2043-01-04 Söndag
+2043-01-06 Trettondedag jul
+2043-01-11 Söndag
+2043-01-18 Söndag
+2043-01-25 Söndag
+2043-02-01 Söndag
+2043-02-08 Söndag
+2043-02-15 Söndag
+2043-02-22 Söndag
+2043-03-01 Söndag
+2043-03-08 Söndag
+2043-03-15 Söndag
+2043-03-22 Söndag
+2043-03-27 Långfredagen
+2043-03-29 Påskdagen; Söndag
+2043-03-30 Annandag påsk
+2043-04-05 Söndag
+2043-04-12 Söndag
+2043-04-19 Söndag
+2043-04-26 Söndag
+2043-05-01 Första maj
+2043-05-03 Söndag
+2043-05-07 Kristi himmelsfärdsdag
+2043-05-10 Söndag
+2043-05-17 Pingstdagen; Söndag
+2043-05-24 Söndag
+2043-05-31 Söndag
+2043-06-06 Sveriges nationaldag
+2043-06-07 Söndag
+2043-06-14 Söndag
+2043-06-19 Midsommarafton
+2043-06-20 Midsommardagen
+2043-06-21 Söndag
+2043-06-28 Söndag
+2043-07-05 Söndag
+2043-07-12 Söndag
+2043-07-19 Söndag
+2043-07-26 Söndag
+2043-08-02 Söndag
+2043-08-09 Söndag
+2043-08-16 Söndag
+2043-08-23 Söndag
+2043-08-30 Söndag
+2043-09-06 Söndag
+2043-09-13 Söndag
+2043-09-20 Söndag
+2043-09-27 Söndag
+2043-10-04 Söndag
+2043-10-11 Söndag
+2043-10-18 Söndag
+2043-10-25 Söndag
+2043-10-31 Alla helgons dag
+2043-11-01 Söndag
+2043-11-08 Söndag
+2043-11-15 Söndag
+2043-11-22 Söndag
+2043-11-29 Söndag
+2043-12-06 Söndag
+2043-12-13 Söndag
+2043-12-20 Söndag
+2043-12-24 Julafton
+2043-12-25 Juldagen
+2043-12-26 Annandag jul
+2043-12-27 Söndag
+2043-12-31 Nyårsafton
+2044-01-01 Nyårsdagen
+2044-01-03 Söndag
+2044-01-06 Trettondedag jul
+2044-01-10 Söndag
+2044-01-17 Söndag
+2044-01-24 Söndag
+2044-01-31 Söndag
+2044-02-07 Söndag
+2044-02-14 Söndag
+2044-02-21 Söndag
+2044-02-28 Söndag
+2044-03-06 Söndag
+2044-03-13 Söndag
+2044-03-20 Söndag
+2044-03-27 Söndag
+2044-04-03 Söndag
+2044-04-10 Söndag
+2044-04-15 Långfredagen
+2044-04-17 Påskdagen; Söndag
+2044-04-18 Annandag påsk
+2044-04-24 Söndag
+2044-05-01 Första maj; Söndag
+2044-05-08 Söndag
+2044-05-15 Söndag
+2044-05-22 Söndag
+2044-05-26 Kristi himmelsfärdsdag
+2044-05-29 Söndag
+2044-06-05 Pingstdagen; Söndag
+2044-06-06 Sveriges nationaldag
+2044-06-12 Söndag
+2044-06-19 Söndag
+2044-06-24 Midsommarafton
+2044-06-25 Midsommardagen
+2044-06-26 Söndag
+2044-07-03 Söndag
+2044-07-10 Söndag
+2044-07-17 Söndag
+2044-07-24 Söndag
+2044-07-31 Söndag
+2044-08-07 Söndag
+2044-08-14 Söndag
+2044-08-21 Söndag
+2044-08-28 Söndag
+2044-09-04 Söndag
+2044-09-11 Söndag
+2044-09-18 Söndag
+2044-09-25 Söndag
+2044-10-02 Söndag
+2044-10-09 Söndag
+2044-10-16 Söndag
+2044-10-23 Söndag
+2044-10-30 Söndag
+2044-11-05 Alla helgons dag
+2044-11-06 Söndag
+2044-11-13 Söndag
+2044-11-20 Söndag
+2044-11-27 Söndag
+2044-12-04 Söndag
+2044-12-11 Söndag
+2044-12-18 Söndag
+2044-12-24 Julafton
+2044-12-25 Juldagen; Söndag
+2044-12-26 Annandag jul
+2044-12-31 Nyårsafton
+2045-01-01 Nyårsdagen; Söndag
+2045-01-06 Trettondedag jul
+2045-01-08 Söndag
+2045-01-15 Söndag
+2045-01-22 Söndag
+2045-01-29 Söndag
+2045-02-05 Söndag
+2045-02-12 Söndag
+2045-02-19 Söndag
+2045-02-26 Söndag
+2045-03-05 Söndag
+2045-03-12 Söndag
+2045-03-19 Söndag
+2045-03-26 Söndag
+2045-04-02 Söndag
+2045-04-07 Långfredagen
+2045-04-09 Påskdagen; Söndag
+2045-04-10 Annandag påsk
+2045-04-16 Söndag
+2045-04-23 Söndag
+2045-04-30 Söndag
+2045-05-01 Första maj
+2045-05-07 Söndag
+2045-05-14 Söndag
+2045-05-18 Kristi himmelsfärdsdag
+2045-05-21 Söndag
+2045-05-28 Pingstdagen; Söndag
+2045-06-04 Söndag
+2045-06-06 Sveriges nationaldag
+2045-06-11 Söndag
+2045-06-18 Söndag
+2045-06-23 Midsommarafton
+2045-06-24 Midsommardagen
+2045-06-25 Söndag
+2045-07-02 Söndag
+2045-07-09 Söndag
+2045-07-16 Söndag
+2045-07-23 Söndag
+2045-07-30 Söndag
+2045-08-06 Söndag
+2045-08-13 Söndag
+2045-08-20 Söndag
+2045-08-27 Söndag
+2045-09-03 Söndag
+2045-09-10 Söndag
+2045-09-17 Söndag
+2045-09-24 Söndag
+2045-10-01 Söndag
+2045-10-08 Söndag
+2045-10-15 Söndag
+2045-10-22 Söndag
+2045-10-29 Söndag
+2045-11-04 Alla helgons dag
+2045-11-05 Söndag
+2045-11-12 Söndag
+2045-11-19 Söndag
+2045-11-26 Söndag
+2045-12-03 Söndag
+2045-12-10 Söndag
+2045-12-17 Söndag
+2045-12-24 Julafton; Söndag
+2045-12-25 Juldagen
+2045-12-26 Annandag jul
+2045-12-31 Nyårsafton; Söndag
+2046-01-01 Nyårsdagen
+2046-01-06 Trettondedag jul
+2046-01-07 Söndag
+2046-01-14 Söndag
+2046-01-21 Söndag
+2046-01-28 Söndag
+2046-02-04 Söndag
+2046-02-11 Söndag
+2046-02-18 Söndag
+2046-02-25 Söndag
+2046-03-04 Söndag
+2046-03-11 Söndag
+2046-03-18 Söndag
+2046-03-23 Långfredagen
+2046-03-25 Påskdagen; Söndag
+2046-03-26 Annandag påsk
+2046-04-01 Söndag
+2046-04-08 Söndag
+2046-04-15 Söndag
+2046-04-22 Söndag
+2046-04-29 Söndag
+2046-05-01 Första maj
+2046-05-03 Kristi himmelsfärdsdag
+2046-05-06 Söndag
+2046-05-13 Pingstdagen; Söndag
+2046-05-20 Söndag
+2046-05-27 Söndag
+2046-06-03 Söndag
+2046-06-06 Sveriges nationaldag
+2046-06-10 Söndag
+2046-06-17 Söndag
+2046-06-22 Midsommarafton
+2046-06-23 Midsommardagen
+2046-06-24 Söndag
+2046-07-01 Söndag
+2046-07-08 Söndag
+2046-07-15 Söndag
+2046-07-22 Söndag
+2046-07-29 Söndag
+2046-08-05 Söndag
+2046-08-12 Söndag
+2046-08-19 Söndag
+2046-08-26 Söndag
+2046-09-02 Söndag
+2046-09-09 Söndag
+2046-09-16 Söndag
+2046-09-23 Söndag
+2046-09-30 Söndag
+2046-10-07 Söndag
+2046-10-14 Söndag
+2046-10-21 Söndag
+2046-10-28 Söndag
+2046-11-03 Alla helgons dag
+2046-11-04 Söndag
+2046-11-11 Söndag
+2046-11-18 Söndag
+2046-11-25 Söndag
+2046-12-02 Söndag
+2046-12-09 Söndag
+2046-12-16 Söndag
+2046-12-23 Söndag
+2046-12-24 Julafton
+2046-12-25 Juldagen
+2046-12-26 Annandag jul
+2046-12-30 Söndag
+2046-12-31 Nyårsafton
+2047-01-01 Nyårsdagen
+2047-01-06 Söndag; Trettondedag jul
+2047-01-13 Söndag
+2047-01-20 Söndag
+2047-01-27 Söndag
+2047-02-03 Söndag
+2047-02-10 Söndag
+2047-02-17 Söndag
+2047-02-24 Söndag
+2047-03-03 Söndag
+2047-03-10 Söndag
+2047-03-17 Söndag
+2047-03-24 Söndag
+2047-03-31 Söndag
+2047-04-07 Söndag
+2047-04-12 Långfredagen
+2047-04-14 Påskdagen; Söndag
+2047-04-15 Annandag påsk
+2047-04-21 Söndag
+2047-04-28 Söndag
+2047-05-01 Första maj
+2047-05-05 Söndag
+2047-05-12 Söndag
+2047-05-19 Söndag
+2047-05-23 Kristi himmelsfärdsdag
+2047-05-26 Söndag
+2047-06-02 Pingstdagen; Söndag
+2047-06-06 Sveriges nationaldag
+2047-06-09 Söndag
+2047-06-16 Söndag
+2047-06-21 Midsommarafton
+2047-06-22 Midsommardagen
+2047-06-23 Söndag
+2047-06-30 Söndag
+2047-07-07 Söndag
+2047-07-14 Söndag
+2047-07-21 Söndag
+2047-07-28 Söndag
+2047-08-04 Söndag
+2047-08-11 Söndag
+2047-08-18 Söndag
+2047-08-25 Söndag
+2047-09-01 Söndag
+2047-09-08 Söndag
+2047-09-15 Söndag
+2047-09-22 Söndag
+2047-09-29 Söndag
+2047-10-06 Söndag
+2047-10-13 Söndag
+2047-10-20 Söndag
+2047-10-27 Söndag
+2047-11-02 Alla helgons dag
+2047-11-03 Söndag
+2047-11-10 Söndag
+2047-11-17 Söndag
+2047-11-24 Söndag
+2047-12-01 Söndag
+2047-12-08 Söndag
+2047-12-15 Söndag
+2047-12-22 Söndag
+2047-12-24 Julafton
+2047-12-25 Juldagen
+2047-12-26 Annandag jul
+2047-12-29 Söndag
+2047-12-31 Nyårsafton
+2048-01-01 Nyårsdagen
+2048-01-05 Söndag
+2048-01-06 Trettondedag jul
+2048-01-12 Söndag
+2048-01-19 Söndag
+2048-01-26 Söndag
+2048-02-02 Söndag
+2048-02-09 Söndag
+2048-02-16 Söndag
+2048-02-23 Söndag
+2048-03-01 Söndag
+2048-03-08 Söndag
+2048-03-15 Söndag
+2048-03-22 Söndag
+2048-03-29 Söndag
+2048-04-03 Långfredagen
+2048-04-05 Påskdagen; Söndag
+2048-04-06 Annandag påsk
+2048-04-12 Söndag
+2048-04-19 Söndag
+2048-04-26 Söndag
+2048-05-01 Första maj
+2048-05-03 Söndag
+2048-05-10 Söndag
+2048-05-14 Kristi himmelsfärdsdag
+2048-05-17 Söndag
+2048-05-24 Pingstdagen; Söndag
+2048-05-31 Söndag
+2048-06-06 Sveriges nationaldag
+2048-06-07 Söndag
+2048-06-14 Söndag
+2048-06-19 Midsommarafton
+2048-06-20 Midsommardagen
+2048-06-21 Söndag
+2048-06-28 Söndag
+2048-07-05 Söndag
+2048-07-12 Söndag
+2048-07-19 Söndag
+2048-07-26 Söndag
+2048-08-02 Söndag
+2048-08-09 Söndag
+2048-08-16 Söndag
+2048-08-23 Söndag
+2048-08-30 Söndag
+2048-09-06 Söndag
+2048-09-13 Söndag
+2048-09-20 Söndag
+2048-09-27 Söndag
+2048-10-04 Söndag
+2048-10-11 Söndag
+2048-10-18 Söndag
+2048-10-25 Söndag
+2048-10-31 Alla helgons dag
+2048-11-01 Söndag
+2048-11-08 Söndag
+2048-11-15 Söndag
+2048-11-22 Söndag
+2048-11-29 Söndag
+2048-12-06 Söndag
+2048-12-13 Söndag
+2048-12-20 Söndag
+2048-12-24 Julafton
+2048-12-25 Juldagen
+2048-12-26 Annandag jul
+2048-12-27 Söndag
+2048-12-31 Nyårsafton
+2049-01-01 Nyårsdagen
+2049-01-03 Söndag
+2049-01-06 Trettondedag jul
+2049-01-10 Söndag
+2049-01-17 Söndag
+2049-01-24 Söndag
+2049-01-31 Söndag
+2049-02-07 Söndag
+2049-02-14 Söndag
+2049-02-21 Söndag
+2049-02-28 Söndag
+2049-03-07 Söndag
+2049-03-14 Söndag
+2049-03-21 Söndag
+2049-03-28 Söndag
+2049-04-04 Söndag
+2049-04-11 Söndag
+2049-04-16 Långfredagen
+2049-04-18 Påskdagen; Söndag
+2049-04-19 Annandag påsk
+2049-04-25 Söndag
+2049-05-01 Första maj
+2049-05-02 Söndag
+2049-05-09 Söndag
+2049-05-16 Söndag
+2049-05-23 Söndag
+2049-05-27 Kristi himmelsfärdsdag
+2049-05-30 Söndag
+2049-06-06 Pingstdagen; Sveriges nationaldag; Söndag
+2049-06-13 Söndag
+2049-06-20 Söndag
+2049-06-25 Midsommarafton
+2049-06-26 Midsommardagen
+2049-06-27 Söndag
+2049-07-04 Söndag
+2049-07-11 Söndag
+2049-07-18 Söndag
+2049-07-25 Söndag
+2049-08-01 Söndag
+2049-08-08 Söndag
+2049-08-15 Söndag
+2049-08-22 Söndag
+2049-08-29 Söndag
+2049-09-05 Söndag
+2049-09-12 Söndag
+2049-09-19 Söndag
+2049-09-26 Söndag
+2049-10-03 Söndag
+2049-10-10 Söndag
+2049-10-17 Söndag
+2049-10-24 Söndag
+2049-10-31 Söndag
+2049-11-06 Alla helgons dag
+2049-11-07 Söndag
+2049-11-14 Söndag
+2049-11-21 Söndag
+2049-11-28 Söndag
+2049-12-05 Söndag
+2049-12-12 Söndag
+2049-12-19 Söndag
+2049-12-24 Julafton
+2049-12-25 Juldagen
+2049-12-26 Annandag jul; Söndag
+2049-12-31 Nyårsafton
+2050-01-01 Nyårsdagen
+2050-01-02 Söndag
+2050-01-06 Trettondedag jul
+2050-01-09 Söndag
+2050-01-16 Söndag
+2050-01-23 Söndag
+2050-01-30 Söndag
+2050-02-06 Söndag
+2050-02-13 Söndag
+2050-02-20 Söndag
+2050-02-27 Söndag
+2050-03-06 Söndag
+2050-03-13 Söndag
+2050-03-20 Söndag
+2050-03-27 Söndag
+2050-04-03 Söndag
+2050-04-08 Långfredagen
+2050-04-10 Påskdagen; Söndag
+2050-04-11 Annandag påsk
+2050-04-17 Söndag
+2050-04-24 Söndag
+2050-05-01 Första maj; Söndag
+2050-05-08 Söndag
+2050-05-15 Söndag
+2050-05-19 Kristi himmelsfärdsdag
+2050-05-22 Söndag
+2050-05-29 Pingstdagen; Söndag
+2050-06-05 Söndag
+2050-06-06 Sveriges nationaldag
+2050-06-12 Söndag
+2050-06-19 Söndag
+2050-06-24 Midsommarafton
+2050-06-25 Midsommardagen
+2050-06-26 Söndag
+2050-07-03 Söndag
+2050-07-10 Söndag
+2050-07-17 Söndag
+2050-07-24 Söndag
+2050-07-31 Söndag
+2050-08-07 Söndag
+2050-08-14 Söndag
+2050-08-21 Söndag
+2050-08-28 Söndag
+2050-09-04 Söndag
+2050-09-11 Söndag
+2050-09-18 Söndag
+2050-09-25 Söndag
+2050-10-02 Söndag
+2050-10-09 Söndag
+2050-10-16 Söndag
+2050-10-23 Söndag
+2050-10-30 Söndag
+2050-11-05 Alla helgons dag
+2050-11-06 Söndag
+2050-11-13 Söndag
+2050-11-20 Söndag
+2050-11-27 Söndag
+2050-12-04 Söndag
+2050-12-11 Söndag
+2050-12-18 Söndag
+2050-12-24 Julafton
+2050-12-25 Juldagen; Söndag
+2050-12-26 Annandag jul
+2050-12-31 Nyårsafton
